@@ -7,7 +7,7 @@ const newsItems = [
     category: "MMA",
     tag: "MMA NEWS",
     date: "January 30, 2026",
-    title: "Rising Fighters Making Their Mark on the Competition",
+    title: "New Fighters Join the Roster Ahead of Upcoming Events",
     img: "https://images.unsplash.com/photo-1517438322307-e67111335449?q=80&w=1200",
   },
   {
@@ -16,7 +16,7 @@ const newsItems = [
     tag: "MMA NEWS",
     date: "January 26, 2026",
     title: "The Greatest Moments in MMA History",
-    img: "https://images.unsplash.com/photo-1732485139117-79cf2580961e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    img: "https://images.unsplash.com/photo-1777305628889-13832df3e542?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 3,
@@ -31,8 +31,8 @@ const newsItems = [
     category: "Interviews",
     tag: "INTERVIEW",
     date: "January 18, 2026",
-    title: "Experienced Veterans Return for Another Run",
-    img: "https://images.unsplash.com/photo-1680022548963-1d8e630a272b?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    title: "India Top Combat Athletes — Current Standings",
+    img: "https://plus.unsplash.com/premium_photo-1711989224221-d055429aa508?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 5,
@@ -55,12 +55,10 @@ export default function NewsSection() {
       ? newsItems
       : newsItems.filter((n) => n.category === activeCategory);
 
-  // Reset to first story whenever the category changes
   useEffect(() => {
     setActiveIndex(0);
   }, [activeCategory]);
 
-  // Auto-rotate the featured story every 5 seconds
   useEffect(() => {
     if (filtered.length <= 1) return;
     const interval = setInterval(() => {
@@ -76,7 +74,7 @@ export default function NewsSection() {
   const prev = () => setActiveIndex((i) => (i - 1 + filtered.length) % filtered.length);
 
   return (
-    <section className="bg-black">
+    <section id="news" className="bg-black">
       <div className="max-w-7xl mx-auto px-6 py-10">
         {/* Category tabs */}
         <div className="flex gap-2 mb-6 flex-wrap">

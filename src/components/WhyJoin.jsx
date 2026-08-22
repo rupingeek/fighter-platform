@@ -20,7 +20,7 @@ const reasons = [
 
 export default function WhyJoin() {
   return (
-    <section className="max-w-7xl mx-auto px-6 py-20">
+    <section id="why-join" className="max-w-7xl mx-auto px-6 py-20">
       <h2 className="font-display text-3xl md:text-4xl text-center mb-12">
         WHY REGISTER ON <span className="text-accent">BFCFIGHT</span>
       </h2>

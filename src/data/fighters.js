@@ -1,0 +1,58 @@
+// Placeholder data — replace with a real API call backend
+// exposes an endpoint for approved/verified fighters (e.g. GET /api/fighters).
+const fighters = [
+  {
+    slug: "rohit-sharma",
+    name: "Rohit Sharma",
+    alias: "The Punjab Tiger",
+    photo: "https://images.unsplash.com/photo-1776542148559-0723ea14703b?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    division: "Lightweight",
+    weight: 74,
+    city: "Amritsar",
+    state: "Punjab",
+    wins: 12,
+    losses: 3,
+    verified: true,
+  },
+  {
+    slug: "arjun-mehta",
+    name: "Arjun Mehta",
+    alias: "Iron Fist",
+    photo: "https://images.unsplash.com/photo-1626248903431-ac02b78c01fa?q=80&w=964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    division: "Welterweight",
+    weight: 81,
+    city: "Jalandhar",
+    state: "Punjab",
+    wins: 9,
+    losses: 2,
+    verified: true,
+  },
+  {
+    slug: "simran-kaur",
+    name: "Simran Kaur",
+    alias: "Storm",
+    photo: "https://plus.unsplash.com/premium_photo-1663011035498-2fe21f2bab1e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    division: "Featherweight",
+    weight: 58,
+    city: "Ludhiana",
+    state: "Punjab",
+    wins: 14,
+    losses: 1,
+    verified: true,
+  },
+  {
+    slug: "manpreet-singh",
+    name: "Manpreet Singh",
+    alias: "The Wall",
+    photo: "https://plus.unsplash.com/premium_photo-1672774484201-5fc5310cd101?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    division: "Heavyweight",
+    weight: 98,
+    city: "Patiala",
+    state: "Punjab",
+    wins: 7,
+    losses: 4,
+    verified: true,
+  },
+];
+
+export default fighters;
